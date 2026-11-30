@@ -59,13 +59,88 @@ Controller compatibility is expected to improve through further testing and comm
 
 ## Installation and usage
 
-Compiled Windows builds of Arbiter and MAD LAB are available under the **Releases** section of this repository.
+### Downloading the applications
 
-**Arbiter:** Extract the archive, connect your controller, launch Mad Max, open Arbiter and press Start. Keep Arbiter running during gameplay.
+1. Open the **Releases** section of this GitHub repository.
+2. Select the latest release.
+3. Scroll down to the **Assets** section.
+4. Download the Arbiter or MAD LAB ZIP archive, depending on which application you want to use.
+5. Right-click the downloaded ZIP and select **Extract All**.
 
-**MAD LAB:** Extract the archive, launch the application and complete the controller setup before selecting a demonstration.
+Do not download the automatically generated Source code archives unless you intend to inspect, modify or compile the applications yourself.
 
-Neither compiled application requires a separate Python installation.
+Both applications are standalone Windows programs. No separate Python installation or programming knowledge is required.
+
+### Using Arbiter with Mad Max
+
+1. Extract the entire Arbiter archive into a folder of your choice.
+2. Connect your controller through USB or Bluetooth.
+3. Launch Mad Max normally.
+4. Open the extracted Arbiter folder and launch the executable.
+5. Press **Start** in Arbiter.
+6. Return to the game and play normally.
+
+Arbiter must remain running in the background during gameplay. Closing it will stop the custom haptic feedback.
+
+You do not need to place Arbiter inside the game's installation directory or replace any original game files.
+
+The default settings represent the intended haptic design. You can adjust the intensity and behavior of different feedback categories through Arbiter's settings.
+
+### Using MAD LAB
+
+Mad Max is not required to use MAD LAB.
+
+1. Extract the entire MAD LAB archive.
+2. Connect your controller.
+3. Launch the MAD LAB executable.
+4. Follow the controller setup process.
+5. Test the individual vibration motors to confirm which ones are functional.
+6. Select one of the available gameplay demonstrations.
+7. Start playback.
+
+During playback, you can switch between three feedback modes:
+
+- **Native:** The original game's recorded vibration feedback.
+- **Custom:** The newly designed haptic feedback.
+- **Hybrid:** A combination of native and custom feedback using the haptic arbitration system.
+
+MAD LAB includes gameplay recordings, which accounts for its larger download size compared to Arbiter.
+
+### Customizing the haptics
+
+Both applications offer independent controls for native and custom feedback.
+
+MAD LAB allows you to experiment with these settings during demonstration playback, making it easier to compare different configurations without repeatedly recreating scenarios in the game.
+
+Once you are satisfied with your configuration, export it from MAD LAB and import it through Arbiter's settings.
+
+### Basic troubleshooting
+
+If you are not receiving vibration feedback:
+
+- Confirm that your controller is connected and recognized by Windows.
+- Use MAD LAB's individual motor tests to check its vibration capabilities.
+- Ensure that vibration is enabled in the game when using Arbiter.
+- Check that Arbiter has been started and is running alongside the game.
+- Try reconnecting your controller or using an alternative connection method.
+- Ensure that all files from the downloaded archive have been extracted. Do not run the executable directly from inside the ZIP or move it away from its associated files.
+
+If the main motors work but the impulse triggers do not, this may indicate a hardware or communication compatibility limitation.
+
+Relevant MAD LAB diagnostic logs can help investigate these issues.
+
+## Development tools
+
+MADHaptics was developed alongside a collection of internal research, observation and testing utilities that collectively form its development kit.
+
+These include:
+
+- **Discovery Tool:** Used to observe and investigate gameplay events, identify potential haptic triggers and understand relationships between different game systems.
+- **Arbiter Capture:** Used to record haptic output and synchronize it with gameplay footage for analysis, testing and MAD LAB demonstrations.
+
+These tools are intended for development purposes and are not included in the standard public release.
+
+I am open to sharing the development kit with other developers and modders interested in haptic research, controller feedback systems or similar implementations in other games. Feel free to contact me through this repository if you are interested.
 
 ## Current development scope
 
@@ -84,7 +159,11 @@ There is currently no fixed development schedule.
 
 Feedback regarding haptic design, controller compatibility, software issues and potential improvements is welcome.
 
+If you experience an issue, useful information includes your controller model, connection method, the application you were using and a description of the problem.
+
 For controller-related issues, relevant MAD LAB diagnostic logs can help identify hardware communication and compatibility problems. Please review logs for personal information before sharing them.
+
+Suggestions for new haptic implementations, improvements to existing feedback and contributions to the project's source code are also welcome.
 
 ## Source code and licensing
 
