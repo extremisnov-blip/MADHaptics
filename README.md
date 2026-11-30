@@ -23,6 +23,16 @@ Current implementations include:
 
 Arbiter runs externally alongside the game and does not require modification of the original game files.
 
+Steam Input
+
+Steam Input and other controller-management software may interfere with MADHaptics' controller detection or haptic output.
+
+Disabling Steam Input for Mad Max is recommended if you encounter controller or vibration issues
+
+For MAD LAB, try closing Steam entirely if you experience controller detection or vibration issues.
+
+Other controller-management applications, such as DS4Windows or reWASD, may also cause conflicts.
+
 ## MAD LAB
 
 MAD LAB is a standalone demonstration, testing and customization application. It uses gameplay recordings synchronized with captured haptic data, allowing users to experience the system without installing or running Mad Max.
