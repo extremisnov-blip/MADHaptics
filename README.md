@@ -1,64 +1,35 @@
 # MADHaptics
 
-**MADHaptics** is an open-source, telemetry-driven haptics system for *Mad Max* (2015) by Avalanche Studios. Rather than simply boosting rumble strength, it reads live gameplay telemetry to deliver layered, context-aware controller feedback—with dedicated support for four-motor Xbox impulse triggers.
+MADHaptics introduces gameplay-driven haptics to Mad Max (2015) by Avalanche Studios. Rather than simply amplifying original rumble, Arbiter responds to gameplay events and mixes custom and native feedback. The project is designed around the four motors of Xbox One and Xbox Series controllers, with an emphasis on impulse triggers.
 
----
+## Applications
 
-## Suite Overview
+- **Arbiter** — live haptics for Mad Max, with independent intensity settings and controller output routing.
+- **MAD LAB** — standalone synchronized gameplay demonstrations, motor testing, native/custom/hybrid comparisons, real-time preset switching and settings export.
+- **MInput** — shared controller identification and output routing used by both applications.
 
-### **Arbiter** *(Runtime Haptics Mod)*
-The live gameplay companion that runs alongside *Mad Max*:
-- **Telemetry-driven feedback:** Dedicated haptics for hand-to-hand combat, driving dynamics, engine RPM, gear shifts, and vehicle impacts.
-- **Native + custom arbitration:** Intelligently blends and arbitrates between the game's native rumble and custom haptic channels.
-- **Four-motor impulse trigger support:** Independent routing and intensity controls for main rumble motors and Xbox impulse triggers.
-- **Real-time tuning:** Adjust custom and native intensities or switch presets on the fly.
+## Using the release
 
-### **MAD LAB** *(Interactive Haptics Sandbox & Configurator)*
-An offline testing and tuning environment—no *Mad Max* installation required:
-- **Live A/B comparison:** Switch between *Native*, *Custom*, and *Hybrid* feedback modes using captured gameplay telemetry and footage.
-- **Hardware diagnostics:** Test individual controller motors and verify impulse trigger routing.
-- **Preset authoring:** Dial in your preferred feel in the Lab tab and export configuration files directly into **Arbiter**.
+Download the Windows ZIPs from Releases and extract each complete application folder. No separate Python installation is required for the frozen builds. Connect your controller, start Mad Max, open Arbiter and press Start. Keep Arbiter running while playing. For MAD LAB, open the application, complete controller setup and select a demonstration.
 
----
+## Building from source
 
-## Quick Start (Pre-Built Releases)
+Use 64-bit Windows with Python 3.10 or newer (Python 3.13 was used for the supplied 1.0 build). From the repository root in PowerShell:
 
-Pre-packaged Windows builds are available on the [**Releases**](../../releases) page and do not require a separate Python installation.
+```powershell
+python .\Build_All.py
+```
 
-1. **Arbiter:** Extract the full ZIP archive into a folder of your choice, connect your controller, launch *Mad Max*, run `Arbiter.exe`, and click **Start**. Keep Arbiter running in the background while playing.
-2. **MAD LAB:** Extract the full ZIP archive, connect your controller, and launch `MAD LAB.exe`. Follow the initial controller setup prompt and pick a scenario to preview the haptics.
+The builder installs dependencies and packages both applications under `Windows_Builds/<timestamp>/`. To build one application, pass `arbiter` or `madlab`. Use `--skip-install` only if all required dependencies are already installed.
 
-> **Note on file sizes:** Standalone builds bundle their own Python and media runtimes. `MAD LAB` is a larger download than `Arbiter` because it includes captured demo footage for offline testing.
+For a source-only MAD LAB session, install its requirements and run `python .\demo_lab.py` from the `MAD LAB` directory. The source includes the replay core. To add demonstrations to a frozen build, put the paired media and `.haptics.json` files in its `Captures` folder. See [capture naming](MAD%20LAB/Captures/README.md). The source repository does not contain the large video files.
 
----
+## Compatibility and limitations
 
-## Hardware & Current Limitations
+Four-motor behavior has been tested on a limited range of controllers, including Xbox Series over USB and Bluetooth. Third-party hardware support and alternative output routes are experimental. A two-motor impulse-trigger fallback is optional and disabled by default. Not every gameplay event has bespoke feedback. Check relevant local diagnostics for controller issues and remove personal information before sharing logs.
 
-- **Controller support:** Primarily designed and tuned around **Xbox One** and **Xbox Series** controllers with impulse triggers.
-- **Third-party controllers:** Compatibility is experimental. Impulse trigger availability depends on your controller's hardware and connection mode (USB vs. Bluetooth/dongle).
-- **Impulse triggers recommended:** An option exists to fold all haptic channels into the main motors, though using impulse triggers is strongly recommended for the intended experience.
-- **Coverage:** Core combat and driving loops are implemented, with additional gameplay events planned for future updates.
+## License and credits
 
----
+MADHaptics original code is intended to be released under the repository's MIT license. Third-party components retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Artwork, game imagery and recordings are separate from the software license and remain subject to applicable rights.
 
-## Troubleshooting & Logs
-
-Detailed diagnostic logging is built in for troubleshooting controller detection or trigger routing issues (keep diagnostics disabled during normal gameplay).
-
-If your controller or impulse triggers aren't behaving as expected, open an **Issue** and attach your log files from **MAD LAB** along with your controller model and connection method.
-
----
-
-## Roadmap & Vision
-
-MADHaptics is an independent experiment in bringing modern, multi-channel haptics to classic PC games. *Mad Max* is the first implementation:
-- **Phase 1 (Current):** Expand event coverage and refine vehicle/combat haptics in *Mad Max*.
-- **Phase 2 (Planned):** **DualSense** adaptive trigger and voice-coil haptics support for deeper tactile feedback.
-
-Feedback, bug reports, and pull requests are welcome.
-
----
-
-## Documentation
-
-- [Architecture & Arbitration Overview](ARCHITECTURE.md) *(for developers and contributors)*
+MADHaptics is an independent, unofficial fan project, not affiliated with Avalanche Studios or Warner Bros. Games.

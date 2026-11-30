@@ -1,0 +1,23 @@
+# Generated Windows builds
+/Windows_Builds/
+/_build/
+/Build_Logs/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Local logs and controller settings
+**/Logs/
+*.log
+*.jsonl
+/Arbiter/hardware.json
+/MAD LAB/Config/*
+!/MAD LAB/Config/controller_config.json
+# Demo media and local timeline sidecars live with release assets
+/MAD LAB/Captures/*
+!/MAD LAB/Captures/README.md
+# Editors and system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
