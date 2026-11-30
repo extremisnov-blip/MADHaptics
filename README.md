@@ -173,7 +173,7 @@ MADHaptics is distributed under the MIT License. Third-party components retain t
 
 MADHaptics is an unofficial project and is not affiliated with Avalanche Studios, Warner Bros. Games, Microsoft or Sony.
 
-Antivirus notice
+##Antivirus notice
 
 Some antivirus software may flag Arbiter due to its use of Frida for runtime game instrumentation. This is necessary for observing gameplay events and generating haptic feedback in real time.
 
@@ -181,10 +181,4 @@ MADHaptics is not designed to perform any malicious activity. The entire public 
 
 If your antivirus flags an executable or dependency, please report the detection so it can be investigated and submitted for false-positive review. Users can also compile the applications themselves using the provided source code and build scripts.
 
-Antivirus notice
 
-Some antivirus software may flag Arbiter due to its use of Frida for runtime game instrumentation. This is necessary for observing gameplay events and generating haptic feedback in real time.
-
-MADHaptics is not designed to perform any malicious activity. The entire public implementation is open-source and available for inspection in this repository.
-
-If your antivirus flags an executable or dependency, please report the detection so it can be investigated and submitted for false-positive review. Users can also compile the applications themselves using the provided source code and build scripts.
