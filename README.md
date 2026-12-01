@@ -191,4 +191,10 @@ MADHaptics is not designed to perform any malicious activity. The entire public 
 
 If your antivirus flags an executable or dependency, please report the detection so it can be investigated and submitted for false-positive review. Users can also compile the applications themselves using the provided source code and build scripts.
 
+Development credits
+
+MADHaptics is an independently directed project developed with extensive AI assistance.
+
+- Project creator: Concept, haptic design, creative direction, gameplay research, hardware testing and final implementation decisions.
+- ChatGPT (OpenAI): Software development, reverse-engineering assistance, system architecture, debugging, testing and documentation.
 
