@@ -1,0 +1,3 @@
+PySide6
+hidapi
+# Optional WGI spectator support: winrt-Windows.Gaming.Input

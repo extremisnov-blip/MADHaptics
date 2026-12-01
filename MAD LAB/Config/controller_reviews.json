@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "devices": {
+    "b93d2b1529b6e659dc5f908d9d640d6b55ec0857ba683561997a694487a92545": {
+      "qualified": false,
+      "results": {},
+      "inventory": [
+        {
+          "module": "GameInput.dll",
+          "status": "DLL loadable; direct API not implemented"
+        },
+        {
+          "module": "GameInputRedist.dll",
+          "status": "DLL loadable; direct API not implemented"
+        },
+        {
+          "module": "Windows.Gaming.Input.dll",
+          "status": "DLL loadable; direct API not implemented"
+        },
+        {
+          "module": "HID",
+          "vendor_id": 1118,
+          "product_id": 2835,
+          "product": "Xbox Wireless Controller",
+          "release_number": 1315,
+          "bus": 2,
+          "connection": "Bluetooth"
+        },
+        {
+          "module": "XInput",
+          "dll": "xinput1_4.dll",
+          "slots": [
+            0
+          ],
+          "connection": "Unknown"
+        },
+        {
+          "module": "Direct WGI",
+          "count": 0,
+          "status": "Enumeration only; physical qualification required"
+        },
+        {
+          "module": "SDL3 / gameinput",
+          "status": "Optional SDL3.dll not installed"
+        },
+        {
+          "module": "SDL3 / wgi",
+          "status": "Optional SDL3.dll not installed"
+        },
+        {
+          "module": "SDL3 / hidapi",
+          "status": "Optional SDL3.dll not installed"
+        }
+      ],
+      "backend": "X1nput-inspired Win32 Bluetooth",
+      "connection": "Bluetooth (HID inventory)"
+    }
+  }
+}

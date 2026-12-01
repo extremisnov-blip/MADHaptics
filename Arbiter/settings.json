@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "native_intensity": "very_high",
+  "custom_intensity": "default",
+  "combat_intensity": "mad",
+  "telegraph_intensity": "medium",
+  "fifth_gear_intensity": "conservative",
+  "vehicle_intensity": "default"
+}

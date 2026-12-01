@@ -1,0 +1,72 @@
+MADHaptics v1.0.1 — consolidated release candidate
+
+This archive supersedes both earlier 1.0.1 hotfix source archives. It includes
+Arbiter, MAD LAB, shared replay core, updated sidecars, reconstruction script
+and the Windows build script. It is not a compiled Windows distribution.
+
+WINDOWS BUILD
+1. Back up your current source and executables. Extract to a clean folder or
+   a backup copy of your existing source root. Keep personal configuration
+   files and existing footage separately.
+2. Put existing vehicle and combat videos in MAD LAB\Captures, named
+   Vehicle-Demo.mp4 and Combat-Demo.mp4 (or matching .mkv/.mov/.webm). The
+   archive already includes Vehicle-Demo.haptics.json and Combat-Demo.haptics.json.
+   Preserve any approved matching .pts.json trim files; rename paired sidecars
+   consistently if your local media have different names. No video bytes were
+   available to package here. Do not distribute footage without authorization.
+3. Run Build_1.0.1.cmd, or from the source root:
+       py -3 Build_All.py all --skip-install
+   Existing Windows dependencies are sufficient. If missing, omit --skip-install.
+4. The builder copies matching source Captures assets into the new dated
+   Windows_Builds directory. Keep each full onedir app folder together.
+   Test before uploading; zip the separate Arbiter and MAD LAB folders for the
+   v1.0.1 GitHub release. Keep 1.0 available for rollback.
+
+CHANGES (all percentages are commanded logical levels, before intensity scaling)
+- 4th gear: initial 35–45% RPM band, settle to 35%; repeat peak 15%, hold 8%,
+  decay floor 4%. Its full-climb allowance is separate from 5th gear.
+- 5th gear: measured initial RPM rise (up to 80%), then settle. Initial hold,
+  repeat peak, repeat hold and floor by preset:
+  Conservative: 20 / 20 / 10 / 5
+  Default (Intended): 30 / 35 / 20 / 10
+  Intense: 50 / 55 / 35 / 20
+  First climb .8 s, .4 s transition to hold; quiet climb .6 s, .4 s transition.
+  All steady phases last 4 seconds, then continuous two-percentage-point/sec
+  decay to the appropriate floor. Integer controller commands are rounded.
+  No spontaneous restart inside a sustained gear episode. Re-entering gear
+  starts a quiet envelope; full strength requires a real measured first-gear
+  acceleration climb (<=45% to >=65% with >=20-point rise, within 2 s, valid
+  input and grounded fresh RPM). Exiting/re-entering vehicle resets budgets.
+- Burnout: 1.2-second quadratic four-channel tail from last active authored
+  burnout output; ordinary driving does not cancel; fresh restart replaces tail.
+  Airborne, traversal disable, vehicle exit and stale input clear it.
+- Vehicle haptics: Default 100%, Low 75%, High 125% capped at 100%, OFF 0%.
+  Applied after global custom gain, before native mixing. OFF affects custom
+  vehicle feedback only; native rumble and native-derived peak accents remain
+  under Native intensity. Combat and hardware routing unchanged. Old settings
+  files default to Vehicle Default; import/export supported on both apps.
+- MAD LAB: selectable isolated fourth, fifth and burnout previews with shared
+  envelope and gain code; revised capture sidecars and explicit reconstruction
+  notice. Combat capture byte-identical to original.
+
+CAPTURE RECONSTRUCTION
+Original video/timestamp alignment, native data, commanded track, pressure and
+non-driving frames retained. New custom/hybrid tracks regenerated for ready
+vehicle frames using recorded RPM/gear and confirmed burnout intervals at
+14.812–16.395, 17.572–19.584, 36.247–37.132 seconds. Ground contact, raw RPM
+freshness and per-layer separation were not stored. First-gear resets and RT
+residual overlays therefore use inference; inconsistent decompositions are
+preserved. The result is a reconstructed demonstration, NOT a new recording of
+physical output. Preserve the original sidecar separately. To reproduce:
+  py -3 "MAD LAB\reconstruct_vehicle.py" "original\Vehicle-Demo.json" "MAD LAB\Captures\Vehicle-Demo.haptics.json"
+The confirmed interval defaults are specific to this capture, not arbitrary clips.
+
+VALIDATION IN LINUX SOURCE ENVIRONMENT
+- 99 Arbiter unit tests, 53 MAD LAB unit tests, all passed.
+- All built-in runtime self-tests passed.
+- 143,592 vehicle capture preset/gain replay checks; 33,558 driving OFF checks.
+- 7,701 combat frames replayed; original combat sidecar byte-identical.
+- Shared core copies identical; standalone preview fallback passed 5 tests.
+- Source compileall and archive CRC check.
+- Windows GUI, PyInstaller executable creation, live game, actual controller
+  sensation and playback video alignment remain to be verified on Windows.
