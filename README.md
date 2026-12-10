@@ -23,15 +23,17 @@ Current implementations include:
 
 Arbiter runs externally alongside the game and does not require modification of the original game files.
 
-Steam Input
+## REQUIREMENTS
 
-Steam Input and other controller-management software may interfere with MADHaptics' controller detection or haptic output.
+MADHaptics has been tested successfully with Steam Input enabled and disabled using an Xbox Series controller, including impulse trigger support.
 
-Disabling Steam Input for Mad Max is recommended if you encounter controller or vibration issues
+Using Steam Input is recommended. You may also want to install [MadMaxFix](https://www.nexusmods.com/madmax/mods/215), which is highly recommended in general and may help with controller detection.
 
-For MAD LAB, try closing Steam entirely if you experience controller detection or vibration issues.
+Mad Max itself may fail to recognize certain controllers due to limitations in its native controller support. This is not necessarily an issue with MADHaptics. In fact, Arbiter may successfully recognize your controller even when the game itself does not.
 
-Other controller-management applications, such as DS4Windows or reWASD, may also cause conflicts.
+Other controllers, including the new Steam Controller and DualSense, may provide standard vibration feedback, but compatibility remains unverified as I do not currently have access to these controllers for testing.
+
+Community feedback regarding compatibility with other controllers is welcome.
 
 ## MAD LAB
 
