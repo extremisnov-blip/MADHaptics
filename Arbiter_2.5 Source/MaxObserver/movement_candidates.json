@@ -1,0 +1,32 @@
+{
+  "9be01d6726750890ce491288c785b803f7e37bc6636c8f1b07ad33268fd21b8c": [
+    "animations/characters/mmax/general/sk012_mmax_fby_gn_fall_roll_land_run.ban"
+  ],
+  "cd9f86fc72a6106cfd4215f653412cbc498ff954b60628057074f3fd9c20e879": [
+    "animations/characters/mmax/general/sk012_mmax_fby_gn_fall_light_land_still.ban"
+  ],
+  "11419ccbcf901526e5f89c0bcc4dc912a44dbde42419ed2ba72e5b383c8b0525": [
+    "animations/characters/mmax/general/sk012_mmax_fby_gn_fall_light_land_run.ban"
+  ],
+  "377df3a2e218d771756acfdea0a3bf9b731ead72a03b01fc6005d0ba3ec3fa7e": [
+    "animations/characters/mmax/general/sk012_mmax_fby_gn_run_relax_terrain_30cm_up.ban"
+  ],
+  "461fea9042ea3046de0eaeb333695b828c2b64ef7d8f661984256ad4e786e46e": [
+    "animations/characters/mmax/general/sk012_mmax_fby_gn_run_relax_terrain_30cm_down.ban"
+  ],
+  "2f103026a38f5da47b40a855355c2d08013ea7a947b801e1844f6b0187d124b7": [
+    "animations/characters/generic/vehicle/sk011_genr_fby_vc_truck_bed_jump_short_fwd.ban"
+  ],
+  "ab8684fa65694f3b094ce7cd540cdd4b10f19550742ce58428eaa24bc1ad7281": [
+    "animations/characters/generic/vehicle/sk011_genr_fby_vc_truck_bed_thstick_jump_short_fwd.ban"
+  ],
+  "bc9a83d8e034aca55316dba8e6cfb82333b598c39b5048480bab743ef747a3c7": [
+    "animations/characters/generic/intro_spawning/sk011_genr_fby_tr_drop_down_pouch_start.ban"
+  ],
+  "34127d221b85908d6f03fb29d756500a408da7c4952b6f22c6ee7366f5608766": [
+    "animations/characters/mmax/mission_specific/3010/sk012_mmax_fby_ms_stumble_on_elevator_idle.ban"
+  ],
+  "8fc1a11dc15ddd364e6a7f03bef8d1e56a59a150d05eddd3a36911282d9aa08c": [
+    "animations/characters/generic/vehicle/sk011_genr_fby_gr_jump_short_fwd.ban"
+  ]
+}

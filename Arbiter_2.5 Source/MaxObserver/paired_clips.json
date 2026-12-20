@@ -1,0 +1,602 @@
+{
+  "animations/characters/enemies/gimp/combat/unarmed/sk011_gimp_fby_cu_react_fury_dropkick.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban",
+    "late": false,
+    "kind": "dropkick",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban"
+    ]
+  },
+  "animations/characters/enemies/king/combat/sk010_king_fby_ca_combat_shiv_critical_stand_front.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_king_critical_stand_front.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_king_critical_stand_front.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_combat_counter_disarm_reversal_shiv_l.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_l.ban",
+    "late": false,
+    "kind": "shiv_reversal",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_l.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_combat_counter_disarm_reversal_shiv_l_v2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_l_v2.ban",
+    "late": false,
+    "kind": "shiv_reversal",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_l_v2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_combat_counter_disarm_reversal_shiv_r.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_r.ban",
+    "late": false,
+    "kind": "shiv_reversal",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_r.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_combat_counter_disarm_reversal_shiv_r_v2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_r_v2.ban",
+    "late": false,
+    "kind": "shiv_reversal",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_reversal_shiv_r_v2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_parry_disarm_bat_l.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_disarm_bat_l.ban",
+    "late": false,
+    "kind": "disarm",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_disarm_bat_l.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_parry_disarm_bat_r.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_disarm_bat_r.ban",
+    "late": false,
+    "kind": "disarm",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_disarm_bat_r.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_react_parried_counter_disarm_shiv_l.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_shiv_l.ban",
+    "late": false,
+    "kind": "shiv_reversal",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_shiv_l.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/armed/sk011_scav_fby_cu_react_parried_counter_disarm_shiv_r.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_shiv_r.ban",
+    "late": false,
+    "kind": "shiv_reversal",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_counter_disarm_shiv_r.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_genr_fby_cu_react_wall_critical_shiv_high_1.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_high_1.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_high_1.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_genr_fby_cu_react_wall_critical_shiv_high_2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_high_2.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_high_2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_genr_fby_cu_react_wall_critical_shiv_mid_1.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_mid_1.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_mid_1.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_genr_fby_cu_react_wall_critical_shiv_mid_2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_mid_2.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_special_critical_wall_shiv_mid_2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_ca_combat_shiv_kneeling_behind_kill.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_kneeling_behind_kill.ban",
+    "late": false,
+    "kind": "shiv",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_kneeling_behind_kill.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_ca_combat_shiv_kneeling_front_kill.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_kneeling_front_kill.ban",
+    "late": false,
+    "kind": "shiv",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_kneeling_front_kill.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_ca_combat_shiv_standing_behind_kill.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_standing_behind_kill.ban",
+    "late": false,
+    "kind": "shiv",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_standing_behind_kill.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_ca_combat_shiv_standing_front_kill.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_standing_front_kill.ban",
+    "late": false,
+    "kind": "shiv",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_combat_shiv_standing_front_kill.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v4.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v4.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v4.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_parry_perf_windmill_counter_armbreak_chop.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perf_windmill_counter_armbreak_chop.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perf_windmill_counter_armbreak_chop.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_parry_perfect_batstick_vs_punch.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_cu_parry_perfect_batstick_vs_punch.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_cu_parry_perfect_batstick_vs_punch.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_parry_perfect_counter_throw_knee_arm.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perfect_counter_throw_knee_arm.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perfect_counter_throw_knee_arm.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_parry_perfect_flying_armbar.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perfect_flying_armbar.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perfect_flying_armbar.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_parry_perfect_throw_knee_arm_v2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perfect_throw_knee_arm_v2.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perfect_throw_knee_arm_v2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_perfect_parry_armbar_v2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_perfect_parry_armbar_v2.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_perfect_parry_armbar_v2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_perfect_parry_armbar_v3.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_perfect_parry_armbar_v3.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_perfect_parry_armbar_v3.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_critical_floor_necksnap_faceup_back.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_faceup_back.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_faceup_back.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_critical_floor_necksnap_faceup_front.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_faceup_front.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_faceup_front.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_critical_floor_necksnap_front.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_front.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_front.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_critical_floor_necksnap_rear.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_rear.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_critical_floor_necksnap_rear.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_fury_shiv_execution.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_attack_fury_shiv_execution.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_attack_fury_shiv_execution.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_fury_shiv_execution_v1.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_attack_fury_shiv_execution_v1.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_attack_fury_shiv_execution_v1.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_parried_perf_r_counter_armbreak_knee.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_counter_perfect_r_armbreak_knee.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_counter_perfect_r_armbreak_knee.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_parried_perf_vs_kick_ankle_break.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_parried_perf_vs_kick_ankle_break_v2.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v2.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v2.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_parried_perf_vs_kick_ankle_break_v3.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v3.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_combat_perfect_parry_vs_kick_ankle_break_v3.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_parry_perf_windmill_counter_armbreak.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perf_windmill_counter_armbreak.ban",
+    "late": false,
+    "kind": "limb",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_parry_perf_windmill_counter_armbreak.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_shiv_attack_critical_floored_facedown_back.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_facedown_back.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_facedown_back.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_shiv_attack_critical_floored_facedown_front.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_facedown_front.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_facedown_front.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_shiv_attack_critical_floored_faceup_footside.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_faceup_footside.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_faceup_footside.ban"
+    ]
+  },
+  "animations/characters/enemies/scav/combat/unarmed/sk011_scav_fby_cu_react_shiv_attack_critical_floored_faceup_headside.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_faceup_headside.ban",
+    "late": false,
+    "kind": "shiv_other",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_shiv_attack_critical_floored_faceup_headside.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_fury_clothesline_death.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_clothesline.ban",
+    "late": true,
+    "kind": "clothesline",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_clothesline.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_fury_dropkick_death.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban",
+    "late": true,
+    "kind": "dropkick",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_fury_throw_death.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_throw.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_throw.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_2h_brutality_critical_necksnap_back_end.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_back_end.ban",
+    "late": true,
+    "kind": "neck_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_back_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_2h_brutality_critical_necksnap_back_start.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_back_start.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_back_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_2h_brutality_critical_necksnap_front_end.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_front_end.ban",
+    "late": true,
+    "kind": "neck_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_front_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_2h_brutality_critical_necksnap_front_start.ban": {
+    "primary": "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_front_start.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/armed/sk012_mmax_fby_ca_2h_brutality_critical_necksnap_front_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_badwallcombo_heavy_end.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_badwallcombo_heavy_end.ban",
+    "late": true,
+    "kind": "wall_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_badwallcombo_heavy_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_badwallcombo_heavy_start.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_badwallcombo_heavy_start.ban",
+    "late": false,
+    "kind": "wall_start",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_badwallcombo_heavy_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_brutality_critical_necksnap_back_end.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_back_end.ban",
+    "late": true,
+    "kind": "neck_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_back_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_brutality_critical_necksnap_back_start.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_back_start.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_back_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_brutality_critical_necksnap_front_end.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_front_end.ban",
+    "late": true,
+    "kind": "neck_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_front_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_brutality_critical_necksnap_front_start.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_front_start.ban",
+    "late": false,
+    "kind": "neck",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_brutality_critical_necksnap_front_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_clothesline_to_critical.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_clothesline.ban",
+    "late": true,
+    "kind": "clothesline",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_clothesline.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_clothesline_to_stand.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_clothesline.ban",
+    "late": true,
+    "kind": "clothesline",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_clothesline.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_dropkick_to_critical.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban",
+    "late": true,
+    "kind": "dropkick",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_dropkick_to_stand.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban",
+    "late": true,
+    "kind": "dropkick",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_dropkick.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_fireman.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_fireman.ban",
+    "late": false,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_fireman.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_fireman_to_critical.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_fireman.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_fireman.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_fireman_to_stand.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_fireman.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_fireman.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_piledriver.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_piledriver.ban",
+    "late": false,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_piledriver.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_piledriver_to_critical.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_piledriver.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_piledriver.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_piledriver_to_stand.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_piledriver.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_piledriver.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_suplex.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_suplex.ban",
+    "late": false,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_suplex.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_suplex_to_critical.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_suplex.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_suplex.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_suplex_to_stand.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_suplex.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_suplex.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_throw_to_critical.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_throw.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_throw.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_fury_throw_to_stand.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_throw.ban",
+    "late": true,
+    "kind": "suplex",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_fury_throw.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_lowwallcombo_heavy_end.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_lowwallcombo_heavy_end.ban",
+    "late": true,
+    "kind": "wall_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_lowwallcombo_heavy_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_lowwallcombo_heavy_start.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_lowwallcombo_heavy_start.ban",
+    "late": false,
+    "kind": "wall_start",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_lowwallcombo_heavy_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_midlowwallcombo_heavy_end.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_midlowwallcombo_heavy_end.ban",
+    "late": true,
+    "kind": "wall_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_midlowwallcombo_heavy_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_midlowwallcombo_heavy_start.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_midlowwallcombo_heavy_start.ban",
+    "late": false,
+    "kind": "wall_start",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_midlowwallcombo_heavy_start.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_wallcombo_heavy_end.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_wallcombo_heavy_end.ban",
+    "late": true,
+    "kind": "wall_end",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_wallcombo_heavy_end.ban"
+    ]
+  },
+  "animations/characters/generic/combat/unarmed/sk011_genr_fby_cu_react_wallcombo_heavy_start.ban": {
+    "primary": "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_wallcombo_heavy_start.ban",
+    "late": false,
+    "kind": "wall_start",
+    "alternatives": [
+      "animations/characters/mmax/combat/unarmed/sk012_mmax_fby_cu_wallcombo_heavy_start.ban"
+    ]
+  }
+}

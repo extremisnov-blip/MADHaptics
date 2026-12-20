@@ -1,0 +1,130 @@
+{
+ "size": 98074624,
+ "types": {
+  "CCharacter": [
+   [
+    19206920,
+    0
+   ],
+   [
+    19206536,
+    8
+   ],
+   [
+    19206504,
+    216
+   ],
+   [
+    19206360,
+    448
+   ],
+   [
+    19206328,
+    456
+   ],
+   [
+    19206304,
+    944
+   ]
+  ],
+  "CPlayer": [
+   [
+    19672144,
+    0
+   ],
+   [
+    19671928,
+    16
+   ],
+   [
+    19671888,
+    1120
+   ]
+  ],
+  "CAnimatedSkeleton@NAnimationSystem": [
+   [
+    20055424,
+    16
+   ],
+   [
+    20055336,
+    0
+   ]
+  ],
+  "hkaAnimatedSkeleton": [
+   [
+    21169320,
+    0
+   ],
+   [
+    21169296,
+    16
+   ]
+  ],
+  "CAnimationInstanceImpl@NAnimationSystem": [
+   [
+    20058528,
+    0
+   ]
+  ],
+  "CDefaultAnimationControl@NAnimationSystem": [
+   [
+    20055448,
+    0
+   ]
+  ],
+  "hkaDefaultAnimationControl": [
+   [
+    21173096,
+    0
+   ]
+  ],
+  "hkaAnimationBinding": [
+   [
+    20062976,
+    0
+   ]
+  ],
+  "hkaSkeleton": [
+   [
+    20064992,
+    0
+   ]
+  ],
+  "hkaSplineCompressedAnimation": [
+   [
+    21184904,
+    0
+   ]
+  ],
+  "hkaInterleavedUncompressedAnimation": [
+   [
+    21195432,
+    0
+   ]
+  ],
+  "hkaAnimationControl": [
+   [
+    21173672,
+    0
+   ]
+  ],
+  "CAnimatedModel": [
+   [
+    19869616,
+    0
+   ]
+  ]
+ },
+ "player": {
+  "off": 34233904,
+  "end": 34234010,
+  "record": 24826032,
+  "hash": 2187915155
+ },
+ "vehicle": {
+  "off": 34746112,
+  "record": 24858032,
+  "hash": 1870138567
+ }
+}
