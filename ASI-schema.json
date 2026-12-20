@@ -1,0 +1,978 @@
+{
+  "native_intensity": {
+    "default": "default",
+    "choices": [
+      "default",
+      "low",
+      "high",
+      "very_high",
+      "mad_max"
+    ],
+    "desktop_only": false
+  },
+  "custom_intensity": {
+    "default": "default",
+    "choices": [
+      "default"
+    ],
+    "desktop_only": false
+  },
+  "combat_intensity": {
+    "default": "default",
+    "choices": [
+      "default",
+      "medium",
+      "high",
+      "mad",
+      "max"
+    ],
+    "desktop_only": false
+  },
+  "telegraph_intensity": {
+    "default": "off",
+    "choices": [
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "fifth_gear_intensity": {
+    "default": "conservative",
+    "choices": [
+      "default",
+      "intense",
+      "conservative"
+    ],
+    "desktop_only": false
+  },
+  "vehicle_intensity": {
+    "default": "default",
+    "choices": [
+      "default"
+    ],
+    "desktop_only": false
+  },
+  "adrenaline": {
+    "default": "full",
+    "choices": [
+      "full",
+      "falls",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "redirect": {
+    "default": "on",
+    "choices": [
+      "on"
+    ],
+    "desktop_only": false
+  },
+  "pressure": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "climbing": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "impulses": {
+    "default": "all",
+    "choices": [
+      "all"
+    ],
+    "desktop_only": false
+  },
+  "shotgun": {
+    "default": "full",
+    "choices": [
+      "full",
+      "75%",
+      "50%",
+      "native",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "sniper": {
+    "default": "full",
+    "choices": [
+      "full",
+      "75%",
+      "50%",
+      "native",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "drink": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "fuel": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "refill": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "jump": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "flash": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "combat_triggers": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "vehicle_triggers": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "movement_triggers": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "counter": {
+    "default": "full",
+    "choices": [
+      "full",
+      "75%",
+      "50%",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "output": {
+    "default": "normal",
+    "choices": [
+      "normal",
+      "adapt"
+    ],
+    "desktop_only": false
+  },
+  "backend": {
+    "default": "minput",
+    "choices": [
+      "minput",
+      "x1nput",
+      "minput-xinput",
+      "minput-sdl"
+    ],
+    "desktop_only": false
+  },
+  "drive_cruise": {
+    "default": "off",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "drive_turbulence": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "auto_scan": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": true
+  },
+  "auto_tray": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": true
+  },
+  "auto_close": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": true
+  },
+  "skin": {
+    "default": "Wasteland",
+    "choices": [
+      "Wasteland",
+      "Glossy",
+      "Windows XP",
+      "Windows 98"
+    ],
+    "desktop_only": true
+  },
+  "native": {
+    "default": true,
+    "choices": [
+      true
+    ],
+    "desktop_only": false
+  },
+  "basic": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "evade": {
+    "default": "all",
+    "choices": [
+      "all",
+      "outside",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "diagnostics": {
+    "default": false,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "verbose": {
+    "default": false,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": true
+  },
+  "food": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "shotgun_reload": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "strangle": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "trigger_strength": {
+    "default": "default",
+    "choices": [
+      "lowest",
+      "low",
+      "default",
+      "high",
+      "very_high"
+    ],
+    "desktop_only": false
+  },
+  "experimental": {
+    "default": "off",
+    "choices": [
+      "off",
+      "ds4",
+      "sense",
+      "steam",
+      "virtual"
+    ],
+    "desktop_only": false
+  },
+  "translate": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "adaptive": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "shifts": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "pads": {
+    "default": true,
+    "choices": [
+      true,
+      false
+    ],
+    "desktop_only": false
+  },
+  "food_canned_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_critter_ms": {
+    "default": -200,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_maggots_ms": {
+    "default": -200,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_scoop_1_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_chew_1_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_scoop_2_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_chew_2_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_discard_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_tear_1_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_bite_1_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_tear_2_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "food_bite_2_ms": {
+    "default": 0,
+    "choices": [
+      -1000,
+      -950,
+      -900,
+      -850,
+      -800,
+      -750,
+      -700,
+      -650,
+      -600,
+      -550,
+      -500,
+      -450,
+      -400,
+      -350,
+      -300,
+      -250,
+      -200,
+      -150,
+      -100,
+      -50,
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      850,
+      900,
+      950,
+      1000
+    ],
+    "desktop_only": false
+  },
+  "driving_feel": {
+    "default": "intended2",
+    "choices": [
+      "legacy",
+      "intended",
+      "intended2"
+    ],
+    "desktop_only": false
+  },
+  "schema": {
+    "default": 1,
+    "choices": [
+      1
+    ],
+    "desktop_only": false
+  },
+  "version": {
+    "default": "2.5",
+    "choices": [
+      "2.5"
+    ],
+    "desktop_only": false
+  },
+  "zipline": {
+    "default": "on",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  },
+  "strong_zipline": {
+    "default": "off",
+    "choices": [
+      "on",
+      "off"
+    ],
+    "desktop_only": false
+  }
+}

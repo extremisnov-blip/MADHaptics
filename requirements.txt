@@ -1,0 +1,5 @@
+frida
+hidapi
+psutil
+pystray
+Pillow

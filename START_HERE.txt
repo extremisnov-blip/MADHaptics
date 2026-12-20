@@ -1,0 +1,43 @@
+MADHaptics Arbiter 2.5 Compact RC9 | Python source
+Read RC9.md for changes, test coverage and hardware defaults.
+ARBITER CAPTURE 07 - Read CAPTURE.md and launch Capture.cmd to record.
+Run.cmd is ordinary playback without recording.
+
+MADHaptics | Arbiter 2.5
+Windows x64 | Mad Max Steam build
+
+If this folder contains Arbiter.exe, open it. Otherwise extract the full
+source ZIP to a writable folder and double-click Run.cmd. Use 64-bit Python
+3.13 if available. First launch installs the dependencies. You can drag
+python.exe onto Run.cmd if automatic Python detection fails.
+
+Close previous Arbiter sessions and rumble testers. Connect one controller
+and launch Mad Max. Auto Scan waits for two detections before connecting.
+Open Arbiter from the tray to change settings. Choose Stop and restore,
+change settings and click Start Arbiter to apply them.
+
+Driving feel defaults to Intended. Leave Impulse Strength at Default to
+start. Adaptive Cruising is optional. High-Speed Turbulence is enabled.
+
+Open Troubleshoot in the top bar for battery, Hardware output and connection
+tips. For a bug report, enable Detailed diagnostics, start a session, reproduce
+the issue and choose Stop and restore. Save the relevant logs from Results.
+Review them before attaching them to a GitHub issue.
+
+Arbiter saves a compact local report as Results/Arbiter25-Latest.zip after
+a normal session. It is replaced at the next normal stop. Detailed diagnostics
+keeps additional reports. Review your reports before sharing.
+
+Source build only
+Build.cmd creates dist/Arbiter.exe, checks startup and creates the player
+ZIP in dist. For the first build you need internet access for dependencies.
+
+Python 2.5 compact release candidate 4
+File > Save settings writes Documents/MADHaptics Settings/arbiter25-settings.json.
+If you are upgrading, keep the old settings file next to the program on first launch.
+Original game rumble is always enabled. Side burner routing is automatic when supported.
+Hover over a grey control to see which setting it requires.
+Use Configure.cmd for settings only. File > Export ASI settings exports the
+current choices for the future Rust edition. See ASI.md for details.
+Use Language to switch immediately. Shorter translated tips and English
+fallbacks are included. Test on Windows before public distribution.

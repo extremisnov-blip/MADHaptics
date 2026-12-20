@@ -1,0 +1,19 @@
+Arbiter 2.5 | Food, boarding and stealth
+Run.cmd runs the source on Windows. Build.cmd creates the executable and release archive.
+Food uses the three Max animation clocks and Food Feel 03 timings. A stale
+clip cancels feedback after 220 ms except the final maggot fade. Food follows
+existing movement and controller output settings. No standalone tester required.
+Boarding retains the existing player match / seat reaction detection. The
+stronger pulse lasts 230 ms. Road feedback drops in 35 ms and returns over
+70 ms. The separate modern driving impact layer is preserved.
+Experimental strangle builds pressure on both triggers. Only the back-end
+neckbreak sound (with or without snd_ prefix) can finish the snap.
+See RELEASE_NOTES.md for the new reload pattern. Armed stealth executions remain unchanged.
+Linux source checks passed. Windows packaging and live controller feel remain unverified.
+
+Food timing patch for Python 2.5
+Under On foot, choose Timing... next to Eating food. Negative values play earlier.
+Critter and maggots start 200 ms earlier by default. Canned food is unchanged.
+Reset to 0 ms restores original timing. Save and restart the Arbiter session.
+Each slider moves the entire pattern. Late settings can lose the end of a
+pattern when animation updates stop, since interruption rules still apply.
