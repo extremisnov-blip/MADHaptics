@@ -108,6 +108,8 @@ Arbiter has a huge catalogue for in-game events and signals that help it underst
 | Xbox One | Intended compatibility |
 | Standard XInput controllers | Conventional rumble support |
 | DualSense | Experimental support |
+| Steam Controller | Experimental Support|
+| Steam Deck | Experimental Support|
 
 MADHaptics was primarily designed around the Xbox Series/One controller's four vibration motors, including its two independent impulse trigger motors.
 
