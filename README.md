@@ -1,4 +1,4 @@
-# MADHaptics 2.5 — Final Release
+# MADHaptics 2.5 
 
 **A VERY extensive controller haptics overhaul for Mad Max (2015).**
 
