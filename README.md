@@ -1,4 +1,4 @@
-# MADHaptics 2.5 
+# MADHaptics 2.5.5
 
 **A VERY extensive controller haptics overhaul for Mad Max (2015).**
 
@@ -7,7 +7,9 @@ MADHaptics is a passion project designed to bring the controller experience of M
 
 Rather than simply amplifying the game's existing vibration, MADHaptics introduces an entirely new layer of handcrafted, context-sensitive haptic feedback, powered by **Arbiter**, a custom runtime haptics engine developed specifically for Mad Max in Python.
 
-[**Download the latest release**](https://github.com/extremisnov-blip/MADHaptics/releases/latest)
+[**Download Arbiter and MAD LAB**](https://github.com/extremisnov-blip/MADHaptics/releases) • [Installation](#installation) • [Controller Support](#controller-support)
+
+**Arbiter 2.5.5** is what you need to play Mad Max with the mod. **[MAD LAB 2.0](#mad-lab-20)** is an optional standalone demo. You can actually feel what I've added with a controller in your hands, even if you don't have Mad Max installed.
 
 ---
 
@@ -18,16 +20,19 @@ Rather than simply amplifying the game's existing vibration, MADHaptics introduc
 Experience more distinctive feedback throughout the game's combat system, with custom haptic patterns for:
 
 - Light and heavy attacks.
-- Counterattacks and incoming attack telegraphs.
+- Counterattacks, including the Feral Blaster’s lunge, and optional incoming attack telegraphs.
 - Executions, takedowns and finishers.
 - Fury attacks and disarms.
-- Melee weapon interactions.
+- Melee weapon hits and weapon breakage.
 - Shotgun firing and reloading.
 - Stealth takedowns.
-- Thunderstick interactions.
+- Thunderstick executions, with separate feedback for the stab and the kick.
+- Experimental Top Dog executions.
 - Protection logic to preserve unique effects that deserve isolated playback.
 
 Custom effects are designed around animation playback, game events, audio signals and contextual information, rather than relying exclusively on the game's native vibration calls. Almost every aspect of the combat system was carefully evaluated , tested and built for throughout the development of MADHaptics 2.5 , repeatedly iterated upon manually by me until it was perfect , trust me....once you play the game with this , it'll be jarring to go back to the original haptic feedback system.
+
+One of the last things I changed was how final blows feel. Try a German suplex and you'll know why lol. **Stronger Final Blows** is ON by default. During a confirmed finish, the game's own rumble can come through on either grip if it's stronger than my effect there. The buildup and the little accents leading up to it still get their own space.
 
 ### Dynamic Driving Haptics
 
@@ -38,11 +43,11 @@ An extensively redesigned driving experience that takes advantage of the Xbox co
 - Gear shifts and RPM progression.
 - Optional Adaptive cruising behavior.
 - Braking, reversing and burnouts , etc have unique behavior and effects.
-- Boost and surge feedback.
-- Vehicle collisions and airborne landings.
-- Turbulence effects when reaching top speeds.
-- New Vehicle Weapon effects with smart protection logic.
-- Subtle effects for minor interactions that increase immersion without being invasive.
+- Boost and surge feedback that follows your gear changes through the boost and back into normal driving.
+- Vehicle collisions, ramming, heavy landings and rolling out of the car at low speeds.
+- High-Speed Turbulence and an independent Stronger Top Speed Pressure option for the right trigger.
+- Vehicle weapon feedback for the harpoon, shotgun and sniper rifle.
+- Subtle effects for things like Chumbucket repairing your car while you’re sitting in it.
 
 Unlike conventional vibration systems, the newest driving design responds to actual vehicle telemetry and player input, allowing the intensity and character of feedback to change naturally throughout a drive , 2.5 (and later) versions put 1.01 to a shame , which says a lot when even 1.01's driving haptic feedback system was leagues ahead of the original game. The goal was to let you feel your ride roar , coast , collide , crash and breathe in your hands through your controller.
 
@@ -54,7 +59,11 @@ Unlike conventional vibration systems, the newest driving design responds to act
 | **Intended 0.5** | An earlier iteration of the redesigned driving system , retained for legacy purposes. |
 | **Intended** | The recommended experience, featuring an incredibly lively and dynamic driving haptic feedback system. |
 
-If you like your long drives to be a bit more "calm" then you can enable Adaptive Cruising under the driving menu in Arbiter 2.5 (and later) , which intelligently (tries its best) to learn your driving behavior and quiet the controller down overtime during repetitive driving habits that may feel fatiguing overtime.  
+**Dev's Mix** is my pick under Impulse Strength and the default for new players. I liked the initial trigger kicks, boost and burnout on Very High, but preferred the RPM climbs and sustained top-speed pressure on High. So I mixed them lol. The original Default is still there if you prefer it.
+
+Try feathering the accelerator between shifts, then hold it all the way down. With **Strong RPM kicks** enabled, even a car that takes its sweet time shifting gears can give you that strong kick in the trigger as the RPM starts climbing again.
+
+If you like your long drives to be a bit more "calm", enable **Adaptive Cruising**. It quiets things down during repetitive stretches of driving that might otherwise get a bit fatiguing.
 
 ### Movement and Environmental Interactions
 
@@ -64,16 +73,17 @@ These include:
 
 - Jumping and landing.
 - Evading.
-- Climbing and traversing obstacles.
+- Climbing, sliding down ladders and squeezing through rocks.
 - Zipline traversal.
 - Drinking from the canteen.
-- Eating food.
+- Using the flashlight.
 - Refuelling your car , collecting water from different sources.
-- Kicking open doors , destroying Insignias , Levers.
+- Kicking open doors and loot crates, breaking insignias and levers.
+- Prying things open with the Jimmy Bar. You can feel the pressure build as you mash the button and ease off as Max loses progress.
 - Hot air balloon controls.
-- Eating critters , canned food or Maggots.
+- Eating critters, canned food or maggots. Even the two scoops out of a can have their own timing.
 
-Most on-foot effects are optional , enabled by default but toggle able in the settings. 
+Most on-foot effects are enabled by default and can be turned off individually. If eating feels out of sync on your system, there's a **Timing** window next to Eating food. I'd leave it alone unless you actually notice an issue.
 
 ---
 
@@ -87,16 +97,39 @@ It also provides a graphical interface for configuring the experience without ma
 
 - Independent native rumble and custom haptics settings.
 - Multiple intensity profiles.
-- Adjustable incoming attack telegraphs (not recommended , makes combat a mess in 2.5 where the impulse triggers are heavily utilized in other effects)
+- **Counter Telegraph** warns you when an attack is coming. It's OFF by default, with Lowest, Medium and High available. I personally leave it off because the impulse triggers are already quite busy during combat.
+- **Counter Vibrations** controls the feedback when you actually perform the counter. You can keep this on even with the warning off.
 - Individual gameplay effect toggles.
-- Driving presets..
+- Driving presets.
 - Impulse trigger intensity adjustments.
 - Advanced effect configuration.
-- Multiple interface themes.
+- Four interface skins.
 - Multilingual interface support.
-- Persistent user settings. ( it saves in a named folder in your documents folder)
+- Persistent settings saved in `Documents/MADHaptics Settings/arbiter25-settings.json`.
 
 Arbiter has a huge catalogue for in-game events and signals that help it understand what's happening in the game at the moment and apply the appropriate effects , it doesn't guess , it knows...for the most part , i have tried my best to make it as bullet proof as i could , there MAY be a stray vibration here and there at times but nothing invasive , some of it might even be from the game itself actually. Native Rumble doesn't simply pass through or mix into MADhaptics Haptic systems , there are multiple protection logic's and intelligent pass through , ideally the game's own rumble should be allowed to still supply rumble for effects i couldn't manage to cover without interrupting or messing up the new designs. 
+
+---
+
+## MAD LAB 2.0
+
+How the hell do you showcase a haptic feedback mod in a video? That was pretty much the reason I made MAD LAB in the first place lol.
+
+I recorded three sets of footage along with the haptic data. Connect your controller, pick a clip and you'll feel what was happening in my hands as I played.
+
+- **Interactions** — eating, drinking, refuelling, traversal, breaking things and a whole lot of little interactions.
+- **Combat** — shotgun effects and a fight in the Thunderdome where I tried to squeeze in as many different moves as I could.
+- **Vehicle** — driving, car combat and vehicle interactions.
+
+Try the same bit of footage in **Native Rumble** to feel the game's original feedback, then switch to **Intended** to feel my version. If there's something you'd change, open **Lab**, adjust the settings, press **Apply settings**, then go back to **Showcase** and select **Custom**. Playback pauses while you're in Lab.
+
+You can save different presets by name. **Export settings for Arbiter** creates or replaces the settings file in your Documents folder. Restart Arbiter to pick up the changes.
+
+Keep each video and its matching `.madlab` file together in the **Captures** folder beside MAD LAB.exe. If you downloaded the videos separately, that's where they go. Keep their filenames intact.
+
+Also, actually driving the car and feeling the trigger kick back under the finger you're accelerating with is a very different experience from watching me do it. So don't judge too early based on the demo alone.
+
+P.S. Try the Steam Deck layout under **Developer → Controller layout**. You don't need a Steam Deck for this one lol.
 
 ---
 
@@ -106,13 +139,17 @@ Arbiter has a huge catalogue for in-game events and signals that help it underst
 |---|---|
 | Xbox Series X/S | Primary development and testing platform |
 | Xbox One | Intended compatibility |
-| Standard XInput controllers | Conventional rumble support |
-| DualSense | Experimental support |
-| DualShock | Experimental support |
-| Steam Controller | Experimental Support|
-| Steam Deck | Experimental Support|
+| Standard XInput controllers | Two-motor adaptation for supported effects |
+| DualSense / Edge | Experimental, use a wired USB connection for trigger effects |
+| DualShock 4 | Experimental, USB with two-motor adaptation |
+| Steam Controller | Experimental, supported USB trackpad pulses on Windows |
+| Steam Deck | Experimental on Windows, SteamOS untested |
 
 MADHaptics was primarily designed around the Xbox Series/One controller's four vibration motors, including its two independent impulse trigger motors.
+
+**Using a third-party controller?** I'd expect some controllers advertising impulse triggers to work through the same Windows interfaces that games already use for Xbox controllers. Whether Arbiter can reach all four motors depends on what your particular controller exposes over USB, Bluetooth or its dongle. Seeing “Xbox 360 Controller” in Windows alone doesn't tell you which motors are physically inside it.
+
+If your controller only exposes two motors, Arbiter can adapt effects for the grips. I did get to have this tested on a third-party two-motor controller and it worked. If Arbiter doesn't pick yours up, try connecting it first with other controllers disconnected. For XInput, make sure it's in **slot 0** (the first player slot). Virtual controllers can take that slot too.
 
 Controllers without impulse triggers may provide a different experience. Experimental controller support should not be considered equivalent to the extensively tested Xbox Series experience in any way , i couldn't test the mod on the experimental hardware but i've added the support in hopes that it ideally works right out of the box for most people or atleast leaves something to build upon for collaborators as the project is open-source. I've already spent weeks making the mod as good as it is and i can't promise its flawless , i could only test on my steam copy and the controllers i own so pardon me for a lack of support for GOG copy and refinement for the dualsense and other popular controllers.
 
@@ -123,7 +160,7 @@ Controllers without impulse triggers may provide a different experience. Experim
 | Game version | Status |
 |---|---|
 | Steam — Windows | Supported |
-| GOG | Not thoroughly tested , likely not Supported |
+| GOG | Unsupported for now |
 | "other" copies| Tested , works as long as the executable is the same as steam or exposes similar addresses|
 
 MADHaptics relies on runtime information exposed by the game's executable. Differences between executable versions may prevent Arbiter from identifying the functions and signals it requires , don't rename your game exe. 
@@ -134,13 +171,13 @@ GOG compatibility was investigated during development, but reliable support coul
 
 ## Installation
 
-1. Download the latest compiled distribution from the [Releases](https://github.com/extremisnov-blip/MADHaptics/releases) page.
+1. Download the compiled **Arbiter** distribution from the [Releases](https://github.com/extremisnov-blip/MADHaptics/releases) page.
 2. Extract the downloaded archive into a folder of your choice.
-3. Connect your controller.
+3. Connect your controller and leave vibration enabled in Mad Max.
 4. Launch Arbiter and Mad Max.
 5. Configure your preferred haptic settings through Arbiter.
 
-Keep Arbiter running while playing. Stop and restart after changing settings.
+You can leave Arbiter outside the game folder. No ASI loader or MAD LAB installation is required. Keep Arbiter running while playing. Stop and restart after changing settings.
 
 If you wish to use Arbiter with Mad Max automatically without having to launch it seperately , use the create shortcut option , select the shortcut or game exe you use to launch the game and Arbiter will create a shortcut that you can then use to launch the game alongside it , ideally relevant settings should be turned ON (ON by default) under program settings inside Arbiter 2.5 (and later) so that after connection to the game upon launch , Arbiter , minimizes to the tray and quits itself automatically upon game exit (disconnection).
 
@@ -150,7 +187,7 @@ For release-specific requirements and instructions, refer to the information pro
 
 ## Recommended Experience
 
-For new players, it is recommended to begin with the default configuration and the **Intended** driving preset.
+For new players, it is recommended to begin with the default configuration and the **Intended** driving preset and **Dev's Mix** under Impulse Strength.
 
 The newest driving system is deliberately responsive to actual driving conditions. Gentle acceleration, aggressive driving, rapid gear changes and sustained cruising are intended to produce different sensations.
 
@@ -166,7 +203,7 @@ MADHaptics originally began as an attempt to introduce missing vibration feedbac
 
 What followed was an extensive reverse-engineering and haptic design project, exploring the game's internal events, animations, audio signals, vehicle telemetry and native vibration behaviour.
 
-Version 2.5 represents the culmination of this work, expanding the original concept into a comprehensive haptic feedback overhaul , a TON of effort was put into this mod despite being created with A.I. Assistance , as an artist myself i even created all of the art used in the mod myself except the controller layout vector art in 1.01's MAD LAB utility , which is a temporary placeholder until it's replaced in the next update to the MAD LAB utility that accommodates 2.5 and its features.
+Version 2.5.5 represents the culmination of this work. A TON of effort went into this mod despite it being created with A.I. assistance. As an artist myself, I also designed Arbiter's look, its skins and drew the icon myself. MAD LAB 2.0 now has its own animated controller layouts for Xbox Series, DualSense, DualShock 4, Steam Controller and Steam Deck.
 
 None of the designs and patterns were conjured up by the A.I. itself as i sat around , i meticulously designed all the effects you feel in this mod by myself , they are a reflection of my own taste in haptics design as someone who's very passionate about controllers and how they bring you closer into the action through these haptic sensations. I've always felt like Controller Vibration/Haptic Feedback has always been incredibly under-appreciated by most people and even big studios , even when something as incredible like the Dualsense or Nintendo's HD Rumble comes out it never ends up being thrived towards by most studios not working under Sony or Nintendo. Mad Max missed its opportunity to add meaningful haptic feedback for so many of its interactions and gameplay systems and didn't even utilize the impulse triggers in the slightest back then , this mod finally brings to this game what it always deserved.
 
@@ -178,7 +215,7 @@ The project was built out of appreciation for Mad Max and a desire to give its r
 
 MADHaptics is an open-source passion project.
 
-The repository contains the source for the latest release, while earlier distributions and available historical source archives can be found on the Releases page.
+If you’re building from source, check the version in the source folder against the [release](https://github.com/extremisnov-blip/MADHaptics/releases) you want to build. Arbiter and MAD LAB each have their own README and build instructions.
 
 Community developers interested in expanding the project are welcome to explore:
 
@@ -189,16 +226,16 @@ Community developers interested in expanding the project are welcome to explore:
 - Improvements to runtime detection.
 - Native implementations of the haptics engine.
 
-MADHaptics is part of my broader **HF-MDK** project (Haptic Feedback Modding Developement Kit, exploring controller haptics design, runtime observation and development utilities.
+MADHaptics is part of my broader **HF-MDK** project (Haptic Feedback Modding Development Kit), exploring controller haptics design, runtime observation and development utilities.
 I may work on other games in the same way later after a long break , such as the Arkham games or Splinter cell , and alike. 
 
 ---
 
 ## Feedback and Bug Reports
 
-If you encounter an issue, please include your game version, controller model, connection method, Arbiter version and a description of the circumstances in which the issue occurred. Use Arbiter's Diagnostics mod to collect data in-game , Arbiter automatically generates a log file besides it on hook errors or alike so remember to share those.
+If you encounter an issue, please include your game version, controller model, connection method, Arbiter version and a description of the circumstances in which the issue occurred. For Arbiter, check `Results/Arbiter25-Latest.zip` beside the app before starting another session. For MAD LAB, use **Developer → Open logs**. Review logs before sharing them.
 
-Please distinguish between reproducible technical issues and personal preferences regarding vibration intensity. And if viberation suddenly stops working , ummm...check your controller's battery level.
+Please distinguish between reproducible technical issues and personal preferences regarding vibration intensity. And if vibration suddenly stops working , ummm...check your controller's battery level.
 
 The mod provides extensive customisation precisely because haptic feedback is a subjective experience.
 
