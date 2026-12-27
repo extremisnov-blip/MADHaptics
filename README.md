@@ -17,6 +17,9 @@ Rather than simply amplifying the game's existing vibration, MADHaptics introduc
 
 ### Combat Haptics
 
+<img width="1280" height="720" alt="MAD AMX" src="https://github.com/user-attachments/assets/dd205f86-29e4-475e-92bf-906a5e07e51c" />
+
+
 Experience more distinctive feedback throughout the game's combat system, with custom haptic patterns for:
 
 - Light and heavy attacks.
@@ -32,6 +35,9 @@ Experience more distinctive feedback throughout the game's combat system, with c
 Custom effects are designed around animation playback, game events, audio signals and contextual information, rather than relying exclusively on the game's native vibration calls. Almost every aspect of the combat system was carefully evaluated , tested and built for throughout the development of MADHaptics , repeatedly iterated upon manually by me until it was perfect , trust me....once you play the game with this , it'll be jarring to go back to the original haptic feedback system.
 
 ### Dynamic Driving Haptics
+
+<img width="622" height="345" alt="aeef480c3b9c414ad6340dc479026758" src="https://github.com/user-attachments/assets/2d2cce95-c559-4d66-99ad-6cc3fdcaeb6b" />
+
 
 An extensively redesigned driving experience that takes advantage of the Xbox controller's impulse triggers.
 
@@ -139,6 +145,9 @@ Also, actually driving the car and feeling the trigger kick back under the finge
 | DualShock 4 | Experimental, USB with two-motor adaptation |
 | Steam Controller | Experimental, supported USB trackpad pulses on Windows |
 | Steam Deck | Experimental on Windows, SteamOS untested |
+
+<img width="544" height="420" alt="MAD_LAB_Xbox" src="https://github.com/user-attachments/assets/fc592306-1a02-49e6-a8c6-186473d42748" />
+
 
 MADHaptics was primarily designed around the Xbox Series/One controller's four vibration motors, including its two independent impulse trigger motors.
 
