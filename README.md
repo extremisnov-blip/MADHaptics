@@ -11,7 +11,7 @@ Rather than simply amplifying the game's existing vibration, MADHaptics introduc
 
 **Arbiter 2.5.5** is what you need to play Mad Max with the mod. **[MAD LAB 2.0](#mad-lab-20)** is an optional standalone demo. You can actually feel what I've added with a controller in your hands, even if you don't have Mad Max installed.
 
-**IMPORTANT: MADHaptics was designed specifically around four independent vibration motors. Two-motor adaptation is provided for compatibility, but significantly compromises the intended experience. Some subtle effects may be imperceptible. I strongly recommend playing with an Xbox Series or Xbox One controller with functioning impulse triggers**
+**IMPORTANT: MADHaptics was designed specifically around four independent vibration motors. Two-motor adaptation is provided for compatibility, but significantly compromises the intended experience. Some subtle effects may be imperceptible. I strongly recommend playing with an Xbox Series or Xbox One controller with functioning impulse triggers. ALSO , Windows Defender might quarantine the Arbiter immediately mid-game , please make sure you allow the file through Windows Defender in that case , it is completely harmless and Windows Defender tends to mark files downloaded from the internet as malware in general , if you don't trust the mode you can check its source here in the Repo and even build it yourself**
 
 
 ---
