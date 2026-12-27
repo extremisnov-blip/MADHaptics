@@ -11,6 +11,9 @@ Rather than simply amplifying the game's existing vibration, MADHaptics introduc
 
 **Arbiter 2.5.5** is what you need to play Mad Max with the mod. **[MAD LAB 2.0](#mad-lab-20)** is an optional standalone demo. You can actually feel what I've added with a controller in your hands, even if you don't have Mad Max installed.
 
+If you choose to or have to play on a controller with only 2 motors , i want to make it clear that that experience is NOT representative of how the mod feels to play with an actual Xbox Series/One Controller , the difference is very stark and the effects were meticulously designed on the targeted controller. 
+
+
 ---
 
 ## Features
@@ -209,7 +212,7 @@ What followed was an extensive reverse-engineering and haptic design project, ex
 
 Version 2.5.5 represents the culmination of this work. A TON of effort went into this mod despite it being created with A.I. assistance. As an artist myself, I also designed Arbiter's look, its skins and drew the icon myself. MAD LAB 2.0 now has its own animated controller layouts for Xbox Series, DualSense, DualShock 4, Steam Controller and Steam Deck.
 
-None of the designs and patterns were conjured up by the A.I. itself as i sat around , i meticulously designed all the effects you feel in this mod by myself , they are a reflection of my own taste in haptics design as someone who's very passionate about controllers and how they bring you closer into the action through these haptic sensations. I've always felt like Controller Vibration/Haptic Feedback has always been incredibly under-appreciated by most people and even big studios , even when something as incredible like the Dualsense or Nintendo's HD Rumble comes out it never ends up being thrived towards by most studios not working under Sony or Nintendo. Mad Max missed its opportunity to add meaningful haptic feedback for so many of its interactions and gameplay systems and didn't even utilize the impulse triggers in the slightest back then , this mod finally brings to this game what it always deserved.
+None of the designs and patterns were conjured up by the A.I. itself , i meticulously designed all the effects you feel in this mod by myself , they are a reflection of my own taste in haptics design as someone who's very passionate about controllers and how they bring you closer into the action through these haptic sensations. I've always felt like Controller Vibration/Haptic Feedback has always been incredibly under-appreciated by most people and even big studios , even when something as incredible like the Dualsense or Nintendo's HD Rumble comes out it never ends up being thrived towards by most studios not working under Sony or Nintendo. Mad Max missed its opportunity to add meaningful haptic feedback for so many of its interactions and gameplay systems and didn't even utilize the impulse triggers in the slightest back then , this mod finally brings to this game what it always deserved.
 
 The project was built out of appreciation for Mad Max and a desire to give its remarkably detailed gameplay systems the controller feedback they deserve.
 
