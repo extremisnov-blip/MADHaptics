@@ -27,12 +27,9 @@ Experience more distinctive feedback throughout the game's combat system, with c
 - Shotgun firing and reloading.
 - Stealth takedowns.
 - Thunderstick executions, with separate feedback for the stab and the kick.
-- Experimental Top Dog executions.
 - Protection logic to preserve unique effects that deserve isolated playback.
 
-Custom effects are designed around animation playback, game events, audio signals and contextual information, rather than relying exclusively on the game's native vibration calls. Almost every aspect of the combat system was carefully evaluated , tested and built for throughout the development of MADHaptics 2.5 , repeatedly iterated upon manually by me until it was perfect , trust me....once you play the game with this , it'll be jarring to go back to the original haptic feedback system.
-
-One of the last things I changed was how final blows feel. Try a German suplex and you'll know why lol. **Stronger Final Blows** is ON by default. During a confirmed finish, the game's own rumble can come through on either grip if it's stronger than my effect there. The buildup and the little accents leading up to it still get their own space.
+Custom effects are designed around animation playback, game events, audio signals and contextual information, rather than relying exclusively on the game's native vibration calls. Almost every aspect of the combat system was carefully evaluated , tested and built for throughout the development of MADHaptics , repeatedly iterated upon manually by me until it was perfect , trust me....once you play the game with this , it'll be jarring to go back to the original haptic feedback system.
 
 ### Dynamic Driving Haptics
 
@@ -59,11 +56,11 @@ Unlike conventional vibration systems, the newest driving design responds to act
 | **Intended 0.5** | An earlier iteration of the redesigned driving system , retained for legacy purposes. |
 | **Intended** | The recommended experience, featuring an incredibly lively and dynamic driving haptic feedback system. |
 
-**Dev's Mix** is my pick under Impulse Strength and the default for new players. I liked the initial trigger kicks, boost and burnout on Very High, but preferred the RPM climbs and sustained top-speed pressure on High. So I mixed them lol. The original Default is still there if you prefer it.
+**Dev's Mix** is my pick under Impulse Strength and the default for new players. I liked the initial trigger kicks, boost and burnout on Very High, but preferred the RPM climbs and sustained top-speed pressure on High.
 
 Try feathering the accelerator between shifts, then hold it all the way down. With **Strong RPM kicks** enabled, even a car that takes its sweet time shifting gears can give you that strong kick in the trigger as the RPM starts climbing again.
 
-If you like your long drives to be a bit more "calm", enable **Adaptive Cruising**. It quiets things down during repetitive stretches of driving that might otherwise get a bit fatiguing.
+If you like your long drives to be a bit more "calm", enable **Adaptive Cruising**. It quiets things down during repetitive stretches of driving that might otherwise get a bit fatiguing , however it's a feature i haven't tested as much as the others , i wouldn't recommend it unless you have a genuine issue with the intended feel.
 
 ### Movement and Environmental Interactions
 
@@ -97,8 +94,7 @@ It also provides a graphical interface for configuring the experience without ma
 
 - Independent native rumble and custom haptics settings.
 - Multiple intensity profiles.
-- **Counter Telegraph** warns you when an attack is coming. It's OFF by default, with Lowest, Medium and High available. I personally leave it off because the impulse triggers are already quite busy during combat.
-- **Counter Vibrations** controls the feedback when you actually perform the counter. You can keep this on even with the warning off.
+- **Counter Vibrations** a strong jolt on counters and an even stronger one for perfect parries.
 - Individual gameplay effect toggles.
 - Driving presets.
 - Impulse trigger intensity adjustments.
@@ -107,13 +103,16 @@ It also provides a graphical interface for configuring the experience without ma
 - Multilingual interface support.
 - Persistent settings saved in `Documents/MADHaptics Settings/arbiter25-settings.json`.
 
-Arbiter has a huge catalogue for in-game events and signals that help it understand what's happening in the game at the moment and apply the appropriate effects , it doesn't guess , it knows...for the most part , i have tried my best to make it as bullet proof as i could , there MAY be a stray vibration here and there at times but nothing invasive , some of it might even be from the game itself actually. Native Rumble doesn't simply pass through or mix into MADhaptics Haptic systems , there are multiple protection logic's and intelligent pass through , ideally the game's own rumble should be allowed to still supply rumble for effects i couldn't manage to cover without interrupting or messing up the new designs. 
+and umm.....well
+- **Counter Telegraph** warns you when an attack is coming. It's OFF by default, with Lowest, Medium and High available. KEEP THIS OFF , in the latest version it destroys how i want combat to feel + it is also sort of broken (i have no intentions of fixing it , it sucks)
+
+Arbiter has a huge catalogue for in-game events and signals that help it understand what's happening in the game at the moment and apply the appropriate effects , it doesn't guess , it knows...for the most part , i have tried my best to make it as bullet proof as i could , there MAY be a stray vibration here and there at times but nothing invasive , some of it might even be from the game itself actually. Native Rumble doesn't simply pass through or mix into MADhaptics Haptic systems , there are multiple protection states for effect and it all intelligently passes through instead of blindly , ideally the game's own rumble should be allowed to still supply rumble for effects i couldn't manage to cover without interrupting or messing up the new designs (that is if the game has anything valuable left to contribute here next to the gazillion effects i had to add). 
 
 ---
 
 ## MAD LAB 2.0
 
-How the hell do you showcase a haptic feedback mod in a video? That was pretty much the reason I made MAD LAB in the first place lol.
+How the hell do you showcase a haptic feedback mod in a video? That was pretty much the reason I made MAD LAB in the first place.
 
 I recorded three sets of footage along with the haptic data. Connect your controller, pick a clip and you'll feel what was happening in my hands as I played.
 
@@ -121,17 +120,13 @@ I recorded three sets of footage along with the haptic data. Connect your contro
 - **Combat** — shotgun effects and a fight in the Thunderdome where I tried to squeeze in as many different moves as I could.
 - **Vehicle** — driving, car combat and vehicle interactions.
 
-Try the same bit of footage in **Native Rumble** to feel the game's original feedback, then switch to **Intended** to feel my version. If there's something you'd change, open **Lab**, adjust the settings, press **Apply settings**, then go back to **Showcase** and select **Custom**. Playback pauses while you're in Lab.
+Try the same bit of footage in **Native Rumble** to feel the game's original feedback (for contrast) , then switch to **Intended** to feel my version. If there's something you'd change, open **Lab**, adjust the settings, press **Apply settings**, then go back to **Showcase** and select **Custom**. Playback pauses while you're in Lab.
 
 You can save different presets by name. **Export settings for Arbiter** creates or replaces the settings file in your Documents folder. Restart Arbiter to pick up the changes.
 
 Keep each video and its matching `.madlab` file together in the **Captures** folder beside MAD LAB.exe. If you downloaded the videos separately, that's where they go. Keep their filenames intact.
 
-Also, actually driving the car and feeling the trigger kick back under the finger you're accelerating with is a very different experience from watching me do it. So don't judge too early based on the demo alone.
-
-P.S. Try the Steam Deck layout under **Developer → Controller layout**. You don't need a Steam Deck for this one lol.
-
----
+Also, actually driving the car and feeling the trigger kick back under the finger you're accelerating with is a very different experience from watching me do it. So don't judge too early based on the demo alone, its really just to "convince" you to give the mod a shot.
 
 ## Controller Support
 
@@ -160,7 +155,7 @@ Controllers without impulse triggers may provide a different experience. Experim
 | Game version | Status |
 |---|---|
 | Steam — Windows | Supported |
-| GOG | Unsupported for now |
+| GOG | Unsupported|
 | "other" copies| Tested , works as long as the executable is the same as steam or exposes similar addresses|
 
 MADHaptics relies on runtime information exposed by the game's executable. Differences between executable versions may prevent Arbiter from identifying the functions and signals it requires , don't rename your game exe. 
@@ -215,7 +210,7 @@ The project was built out of appreciation for Mad Max and a desire to give its r
 
 MADHaptics is an open-source passion project.
 
-If you’re building from source, check the version in the source folder against the [release](https://github.com/extremisnov-blip/MADHaptics/releases) you want to build. Arbiter and MAD LAB each have their own README and build instructions.
+If you’re building from source, check the version in the source folder against the [release](https://github.com/extremisnov-blip/MADHaptics/releases) you want to build. Arbiter and MAD LAB each have their own README and build instructions. I have private documentation of how everything works that i would be happy to provide alongside my own insight to help fork the mod.
 
 Community developers interested in expanding the project are welcome to explore:
 
@@ -249,7 +244,7 @@ The mod provides extensive customisation precisely because haptic feedback is a 
 
 Reverse engineering, programming assistance, technical research and documentation supported by ChatGPT , Claude and Gemini.
 
-Special thanks to the creators of the thunderdome and entityspawner mods , without these two , rigorous testing for making the mod bullet proof wouldn't have been possible
+Special thanks to the creators of the thunderdome, entityspawner and the sandbox save file mods , without these three , rigorous testing to make the mod bullet proof wouldn't have been possible.
 
 Mad Max is the property of its respective rights holders. MADHaptics is an unofficial community project and is not affiliated with Avalanche Studios or Warner Bros. Games.
 
