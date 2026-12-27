@@ -191,6 +191,16 @@ If you wish to use Arbiter with Mad Max automatically without having to launch i
 For release-specific requirements and instructions, refer to the information provided alongside the downloaded distribution.
 
 ---
+## Troubleshooting
+Arbiter disappears or vibration suddenly stops mid-game
+First check your controller's battery and whether Arbiter is still running in the system tray. If it’s gone, check Windows Security.
+While testing the published 2.5.5 build, I had Microsoft Defender quarantine Arbiter during gameplay. The first flashlight click worked and the next one didn’t. Arbiter uses Frida to observe gameplay signals, but I don’t yet know what triggered the detection. I’m submitting the executable to Microsoft for analysis. A false positive hasn’t been confirmed.
+Open Windows Security → Virus & threat protection → Protection history. Expand the alert from the time feedback stopped and check whether the affected file was `Arbiter.exe`. Note the exact detection name.
+If Defender quarantined Arbiter, leave it quarantined while the detection is unresolved. Keep real-time protection on and avoid adding exclusions. If you already allowed it, go to Virus & threat protection → Allowed threats, select the matching entry and choose Don't allow.
+Under Virus & threat protection updates, select Protection updates → Check for updates. Check the release notes for a review result or a replacement build.
+Once the affected build has been cleared or a fix is available, download the appropriate archive from Releases, extract it to a fresh folder and scan it with Microsoft Defender before launching. If the alert returns, stop there and report it with the detection name, Arbiter version and when it happened. Redact personal paths from screenshots.
+If there’s no matching alert, reconnect your controller as the first XInput device (slot 0), check that vibration is enabled in Mad Max and restart Arbiter. If it still fails, see Feedback and Bug Reports.
+Microsoft’s Protection History guide · Windows Security settings
 
 ## Recommended Experience
 
